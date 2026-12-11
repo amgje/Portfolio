@@ -1,17 +1,12 @@
-# Portfolio site — version 2
+# Business website
 
-Plain HTML + CSS.
+Plain HTML + CSS. A small UK scientific data consultancy: Freya (owner, client relations) and Amalie (lead scientist, technical work).
 
-Design changes:
-- warm off-white background instead of dark/grey UI
-- no cards, pills, badges or metric boxes
-- Georgia serif used for section labels and headings
-- projects arranged editorially rather than as dashboard cards
-- metrics on case-study pages shown as a simple line, not boxes
+The three projects are example work by Amalie, built on public mission data and a synthetic dataset. They are labelled as examples, not past client projects.
 
 Before publishing, replace:
-- YOUR_EMAIL_HERE
-- YOUR_LINKEDIN_URL_HERE
+- BUSINESS_NAME (page titles, header, footer, meta description, all pages)
+- YOUR_BUSINESS_EMAIL_HERE (contact link in index.html)
 
 Preview:
 Open index.html, or run:

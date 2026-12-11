@@ -48,6 +48,8 @@ h3{font-family:Georgia,"Times New Roman",serif;font-size:1.55rem;font-weight:400
 .project-text{flex:.85 1 0;min-width:0}
 .project-number{font-family:Georgia,"Times New Roman",serif;font-style:italic;color:var(--accent);margin-bottom:12px}
 .project-text p{color:var(--muted);margin:0 0 16px}
+.project-text .project-label{font-size:.9rem;color:var(--muted);margin:0 0 10px}
+.project-by{margin:20px 0 0;color:var(--muted);font-size:.96rem}
 .project-outcome{font-size:.96rem;color:#4a4742;margin:0 0 16px}
 .project-outcome strong{font-family:Georgia,"Times New Roman",serif;font-weight:400;color:var(--accent)}
 .project-meta{display:flex;justify-content:space-between;align-items:baseline;gap:18px;border-top:1px solid var(--line);padding-top:12px;margin-top:18px}
