@@ -102,4 +102,3 @@ footer{padding:38px 0 60px;border-top:1px solid var(--line);color:#716e68;font-s
 .nav{padding:12px 0}.brand img{height:72px;width:auto;display:block;margin-left:-2px}
 @media(max-width:700px){.nav{flex-wrap:wrap;padding:12px 0;gap:10px 20px}.brand img{height:52px;margin-left:-2px}.nav-links{gap:8px 20px}}
 
-.hero-logo{display:block;width:min(460px,100%);height:auto;margin:0 0 34px -2px}
