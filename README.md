@@ -5,7 +5,7 @@ Plain HTML + CSS. A small UK scientific data consultancy: Freya (owner, client r
 The three projects are example work by Amalie, built on public mission data and a synthetic dataset. They are labelled as examples, not past client projects.
 
 Before publishing, replace:
-- YOUR_BUSINESS_EMAIL_HERE (contact link in index.html)
+- hello@pymatician.co.uk (contact link in index.html)
 
 Preview:
 Open index.html, or run:
