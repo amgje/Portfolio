@@ -256,3 +256,10 @@ main{counter-reset:fig}
 .hero .photo{--tilt:-1.8deg}
 .entry:nth-child(2) .photo{--tilt:2deg}
 .entry:nth-child(3) .photo{--tilt:-2.4deg}
+
+/* one strip per photo, each placed and angled differently */
+.photo::after,.figure::after,.hero .photo::after,.entry:nth-child(2) .photo::after,.case-section:nth-of-type(3n+2) .figure::after{display:none}
+.hero .photo::before{top:-14px;left:24px;margin:0;transform:rotate(-9deg);width:96px}
+.entry:nth-child(1) .photo::before,.case-section:nth-of-type(3n+1) .figure::before{top:-16px;left:62%;margin:0;transform:rotate(3deg);width:118px}
+.entry:nth-child(2) .photo::before,.case-section:nth-of-type(3n+2) .figure::before{top:-4px;left:-30px;margin:0;transform:rotate(-40deg);width:92px}
+.entry:nth-child(3) .photo::before,.case-section:nth-of-type(3n+3) .figure::before{top:2px;left:auto;right:-34px;margin:0;transform:rotate(46deg);width:104px}
