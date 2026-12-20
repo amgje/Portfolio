@@ -36,6 +36,7 @@
   <div class="container hero-grid">
     <div>
       <p class="label">Scientific data consultancy, UK</p>
+      <span class="scrawl scrawl-top" aria-hidden="true"><s>mess</s> &rarr; answers</span>
       <h1 data-unscramble>Have messy data? We unscramble it, clean it and explain it.</h1>
       <p class="margin-note" data-reveal style="--d:.2s">
         <svg viewBox="0 0 64 46" aria-hidden="true"><path d="M56 34 C40 42 16 36 8 10 M8 10 L5 24 M8 10 L22 15"/></svg>
@@ -45,10 +46,12 @@
       <a class="btn" href="#contact" data-email="cta">Send us your dataset</a><a class="text-link" href="#work">See worked examples</a>
     </div>
     <figure class="photo" style="--tilt:1.6deg" data-reveal="pop">
+      <svg class="beforeafter" viewBox="0 0 300 92" aria-hidden="true"><path d="M6 46 l7 -22 l6 40 l7 -34 l6 30 l7 -38 l7 44 l6 -30 l7 22 l6 -14"/><path d="M118 46 h40 m-12 -10 l12 10 l-12 10"/><path d="M178 46 C 198 8, 218 8, 238 46 S 278 84, 296 46"/><text x="8" y="88">before</text><text x="214" y="88">after</text></svg>
       <img src="assets/images/ligo_spectrogram.webp" alt="Spectrogram of LIGO detector data showing a signal rising in frequency" width="1600" height="923" fetchpriority="high" decoding="async">
       <figcaption><b>Fig. 1</b> &mdash; Public LIGO data after whitening and band-pass filtering. <a href="projects/ligo.html">How it was done</a></figcaption>
     </figure>
   </div>
+<span class="eq e1" aria-hidden="true">F(&omega;) = &int; f(t) e<sup>-i&omega;t</sup> dt</span><span class="eq e2" aria-hidden="true">&sigma; = ?</span>
 </section>
 
 <section class="results">
@@ -72,25 +75,25 @@
         <div class="form" data-reveal><span class="f title">Title <i><a href="projects/co2.html">30 inconsistent files became one validated dataset</a></i></span><span class="f a">Project No. <i>01</i></span><span class="f b">Data <i>Synthetic</i></span><span class="pg">1</span></div>
         <div data-reveal style="--d:.1s">
           <p>Experimental files cleaned, checked and flagged by an automated quality-control workflow, then used for a reproducible calibration analysis.</p>
-          <p class="meta">Python, pandas, quality control</p>
+          <p class="scrib" aria-hidden="true"><svg viewBox="0 0 100 40" preserveAspectRatio="none" aria-hidden="true"><path d="M8 22 C 4 4 60 -2 92 8 C 106 20 80 40 40 38 C 10 38 -2 24 14 10"/></svg>30 files &rarr; 1 !</p><br><p class="meta">Python, pandas, quality control</p>
         </div>
-        <figure class="photo" style="--tilt:-1.2deg" data-reveal="right"><img src="assets/images/co2_raw_vs_cleaned.webp" alt="" width="1600" height="1242" loading="lazy" decoding="async"><figcaption>Raw against cleaned data.</figcaption></figure>
+        <figure class="photo" style="--tilt:-1.2deg" data-reveal="right"><img src="assets/images/co2_raw_vs_cleaned.webp" alt="" width="1600" height="1242" loading="lazy" decoding="async"><figcaption>Raw against cleaned data.</figcaption><span class="stamp" aria-hidden="true">Synthetic data</span></figure>
       </article>
       <article class="entry">
         <div class="form" data-reveal><span class="f title">Title <i><a href="projects/ligo.html">4.64 ms delay between two LIGO detectors</a></i></span><span class="f a">Project No. <i>02</i></span><span class="f b">Data <i>Public LIGO</i></span><span class="pg">2</span></div>
         <div data-reveal style="--d:.1s">
           <p>Real detector data whitened, filtered and time-aligned to find when the same signal reached each observatory.</p>
-          <p class="meta">SciPy, FFT, cross-correlation</p>
+          <p class="scrib" aria-hidden="true"><svg viewBox="0 0 100 40" preserveAspectRatio="none" aria-hidden="true"><path d="M8 22 C 4 4 60 -2 92 8 C 106 20 80 40 40 38 C 10 38 -2 24 14 10"/></svg>4.64 ms (!!)</p><br><p class="meta">SciPy, FFT, cross-correlation</p>
         </div>
-        <figure class="photo" style="--tilt:1.1deg" data-reveal="left"><img src="assets/images/ligo_spectrogram.webp" alt="" width="1600" height="923" loading="lazy" decoding="async"><figcaption>Spectrogram of the processed strain.</figcaption></figure>
+        <figure class="photo" style="--tilt:1.1deg" data-reveal="left"><img src="assets/images/ligo_spectrogram.webp" alt="" width="1600" height="923" loading="lazy" decoding="async"><figcaption>Spectrogram of the processed strain.</figcaption><span class="stamp" aria-hidden="true">Public data</span></figure>
       </article>
       <article class="entry">
         <div class="form" data-reveal><span class="f title">Title <i><a href="projects/solar-orbiter.html">1,920 waveforms fitted automatically, 1,550 kept</a></i></span><span class="f a">Project No. <i>03</i></span><span class="f b">Data <i>Solar Orbiter</i></span><span class="pg">3</span></div>
         <div data-reveal style="--d:.1s">
           <p>Dust-impact waveforms fitted with a physical model, then quality-controlled across the whole set.</p>
-          <p class="meta">Nonlinear fitting, batch analysis</p>
+          <p class="scrib" aria-hidden="true"><svg viewBox="0 0 100 40" preserveAspectRatio="none" aria-hidden="true"><path d="M8 22 C 4 4 60 -2 92 8 C 106 20 80 40 40 38 C 10 38 -2 24 14 10"/></svg>1,550 kept</p><br><p class="meta">Nonlinear fitting, batch analysis</p>
         </div>
-        <figure class="photo" style="--tilt:-1deg" data-reveal="right"><img src="assets/images/solar_model_fit.webp" alt="" width="1600" height="878" loading="lazy" decoding="async"><figcaption>Model fit to one waveform.</figcaption></figure>
+        <figure class="photo" style="--tilt:-1deg" data-reveal="right"><img src="assets/images/solar_model_fit.webp" alt="" width="1600" height="878" loading="lazy" decoding="async"><figcaption>Model fit to one waveform.</figcaption><span class="stamp" aria-hidden="true">Public data</span></figure>
       </article>
     </div>
   </div>
@@ -108,7 +111,7 @@
   </div>
 </section>
 
-<section class="section" id="team">
+<section class="torn" id="team">
   <div class="container">
     <p class="label" data-reveal>Who does what</p>
     <h2 data-reveal>Two people, separate jobs</h2>
@@ -128,7 +131,7 @@
       <a class="btn" href="#contact" data-email="cta">Send us your dataset</a>
       <p class="mail">Or email <a data-email="text" href="#contact">hello [at] pymatician.co.uk</a></p>
     </div>
-    <div class="paper-scrap" data-reveal="pop" style="--tilt:1.2deg;--from:3deg">
+    <span class="ring" style="right:8%;top:-40px" aria-hidden="true"></span><div class="paper-scrap" data-reveal="pop" style="--tilt:1.2deg;--from:3deg">
       <h3>What to put in your email</h3>
       <ul class="checklist" style="--d:0s">
         <li style="--d:.0s"><span class="box"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M6 17 L13 25 L28 5"/></svg></span>What the data is and which instrument made it</li>
