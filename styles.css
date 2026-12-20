@@ -65,7 +65,7 @@ p{margin:0 0 var(--lh)}
 
 /* taped photographs */
 .photo{position:relative;margin:0;background:var(--card);padding:12px 12px 0;box-shadow:0 2px 3px rgba(0,0,0,.18),0 14px 26px -12px rgba(0,0,0,.35);transform:rotate(var(--tilt,1.2deg))}
-.photo::before{content:"";position:absolute;top:-14px;left:50%;width:108px;height:30px;margin-left:-54px;background:rgba(200,200,196,.7);transform:rotate(-3deg);box-shadow:0 1px 2px rgba(0,0,0,.08)}
+.photo::before{content:"";position:absolute;top:-14px;left:50%;width:108px;height:30px;margin-left:-54px;background:var(--tape,rgba(255,226,120,.8));transform:rotate(-3deg);box-shadow:0 1px 2px rgba(0,0,0,.08)}
 .photo img{width:100%;background:#fff}
 .photo figcaption,.caption{font-family:var(--type);font-size:.8rem;line-height:1.45;color:var(--pencil);padding:10px 2px 12px}
 .photo figcaption b{color:var(--ink);font-weight:400}
@@ -115,7 +115,7 @@ p{margin:0 0 var(--lh)}
 .enquiry{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:start}
 .enquiry p{max-width:28em}
 .paper-scrap{position:relative;background:var(--card);padding:30px 30px 26px;box-shadow:0 2px 3px rgba(0,0,0,.18),0 16px 26px -14px rgba(0,0,0,.4);transform:rotate(1.2deg)}
-.paper-scrap::before{content:"";position:absolute;top:-14px;left:40px;width:96px;height:28px;background:rgba(200,200,196,.7);transform:rotate(-4deg)}
+.paper-scrap::before{content:"";position:absolute;top:-14px;left:40px;width:96px;height:28px;background:var(--tape,rgba(255,226,120,.8));transform:rotate(-4deg)}
 .paper-scrap h3{font-size:2rem;margin-bottom:10px}
 .checklist{list-style:none;margin:0;padding:0;font-size:1.05rem}
 .checklist li{display:flex;gap:14px;align-items:flex-start;padding:7px 0;line-height:1.45}
@@ -163,7 +163,7 @@ main{counter-reset:fig}
 .case-copy p{margin:0 0 var(--lh)}
 .process{margin:0 0 var(--lh);padding:14px 16px;background:var(--card);border-left:4px solid var(--red);font-family:var(--type);font-size:.84rem;line-height:1.7;transform:rotate(-.6deg)}
 .figure{position:relative;background:var(--card);padding:12px;box-shadow:0 2px 3px rgba(0,0,0,.18),0 14px 26px -12px rgba(0,0,0,.35);transform:rotate(var(--tilt,.7deg))}
-.figure::before{content:"";position:absolute;top:-13px;left:50%;width:100px;height:28px;margin-left:-50px;background:rgba(200,200,196,.7);transform:rotate(2deg)}
+.figure::before{content:"";position:absolute;top:-13px;left:50%;width:100px;height:28px;margin-left:-50px;background:var(--tape,rgba(255,226,120,.8));transform:rotate(2deg)}
 .figure img{width:100%;height:auto;background:#fff}
 .caption{counter-increment:fig;margin-top:14px;padding:0 2px}
 .caption::before{content:"Fig. " counter(fig) " \2014  ";color:var(--ink)}
@@ -228,3 +228,15 @@ main{counter-reset:fig}
 .project-hero .form{grid-template-columns:minmax(0,260px) minmax(0,300px) 1fr;margin-bottom:26px}
 .project-hero .form .f.a{grid-column:1;grid-row:1}.project-hero .form .f.b{grid-column:2;grid-row:1}.project-hero .form .pg{grid-column:3;grid-row:1}
 @media(max-width:900px){.project-hero .form{grid-template-columns:1fr auto}.project-hero .form .f.a,.project-hero .form .f.b{grid-column:1;grid-row:auto}.project-hero .form .pg{grid-column:2;grid-row:1}}
+
+/* coloured tape / stickers on the photos */
+:root{--tape-y:rgba(255,224,102,.85);--tape-p:rgba(255,160,190,.85);--tape-g:rgba(140,215,150,.85)}
+.hero .photo{--tape:var(--tape-y)}
+.entry:nth-child(1) .photo{--tape:var(--tape-y)}
+.entry:nth-child(2) .photo{--tape:var(--tape-p)}
+.entry:nth-child(3) .photo{--tape:var(--tape-g)}
+.case-section:nth-of-type(3n+1) .figure{--tape:var(--tape-y)}
+.case-section:nth-of-type(3n+2) .figure{--tape:var(--tape-p)}
+.case-section:nth-of-type(3n+3) .figure{--tape:var(--tape-g)}
+.photo::before,.figure::before{height:32px;box-shadow:0 1px 3px rgba(0,0,0,.18);clip-path:polygon(0 8%,3% 0,6% 8%,9% 0,12% 8%,15% 0,18% 8%,21% 0,24% 8%,27% 0,30% 8%,33% 0,36% 8%,39% 0,42% 8%,45% 0,48% 8%,51% 0,54% 8%,57% 0,60% 8%,63% 0,66% 8%,69% 0,72% 8%,75% 0,78% 8%,81% 0,84% 8%,87% 0,90% 8%,93% 0,96% 8%,100% 0,100% 92%,97% 100%,94% 92%,91% 100%,88% 92%,85% 100%,82% 92%,79% 100%,76% 92%,73% 100%,70% 92%,67% 100%,64% 92%,61% 100%,58% 92%,55% 100%,52% 92%,49% 100%,46% 92%,43% 100%,40% 92%,37% 100%,34% 92%,31% 100%,28% 92%,25% 100%,22% 92%,19% 100%,16% 92%,13% 100%,10% 92%,7% 100%,4% 92%,1% 100%,0 92%)}
+.paper-scrap::before{background:var(--tape-p)}
