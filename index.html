@@ -7,11 +7,12 @@
 <title>PyMatician | Scientific data analysis and Python automation</title>
 <meta name="description" content="A small UK scientific data consultancy: data cleaning, analysis and Python automation for researchers, engineers and technical businesses.">
 <link rel="canonical" href="https://pymatician.co.uk/">
-<meta name="theme-color" content="#0F1B2D">
+<meta name="theme-color" content="#FBF9F4">
 <meta property="og:type" content="website"><meta property="og:site_name" content="PyMatician"><meta property="og:locale" content="en_GB"><meta property="og:title" content="PyMatician | Scientific data analysis and Python automation"><meta property="og:description" content="A small UK scientific data consultancy: data cleaning, analysis and Python automation for researchers, engineers and technical businesses."><meta property="og:url" content="https://pymatician.co.uk/"><meta property="og:image" content="https://pymatician.co.uk/assets/og-image.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="PyMatician: scientific data, turned into results"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="PyMatician | Scientific data analysis and Python automation"><meta name="twitter:description" content="A small UK scientific data consultancy: data cleaning, analysis and Python automation for researchers, engineers and technical businesses."><meta name="twitter:image" content="https://pymatician.co.uk/assets/og-image.png">
 <link rel="preload" href="assets/fonts/ibm-plex-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="assets/fonts/ibm-plex-sans-latin-500-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="styles.css?v=20261220">
+<link rel="preload" href="assets/fonts/jetbrains-mono-latin-500-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="styles.css?v=20261221">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="icon" href="favicon.ico" sizes="48x48">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
@@ -22,7 +23,7 @@
 <a class="skip-link" href="#main">Skip to content</a>
 <header class="site-header">
   <div class="container nav">
-    <a class="brand" href="index.html"><img src="assets/pymatician-logo-header-dark.svg" alt="PyMatician home" width="360" height="72"></a>
+    <a class="brand" href="index.html"><img src="assets/pymatician-logo-header-light.svg" alt="PyMatician home" width="360" height="72"></a>
     <nav class="nav-links" aria-label="Main">
       <a href="#work">Work</a><a href="#services">Services</a><a href="#team">Team</a>
       <a class="cta" href="#contact" data-email="cta">Send us your dataset</a>
@@ -32,71 +33,106 @@
 
 <main id="main">
 <section class="hero">
-  <div class="container">
-    <h1>Scientific data, turned into results.</h1>
-    <p class="lede">Data cleaning, analysis and Python automation for researchers, engineers and technical businesses.</p>
-    <a class="btn" href="#contact" data-email="cta">Send us your dataset</a><a class="link-light" href="#work">See example work &rarr;</a>
-    <div class="verbs">
-      <div><h2>Clean</h2><p>Messy files, mixed formats and noisy signals become one validated dataset.</p></div>
-      <div><h2>Analyse</h2><p>Signal processing, model fitting and statistics, with figures you can publish.</p></div>
-      <div><h2>Automate</h2><p>Python workflows that repeat the processing and reporting for you.</p></div>
+  <div class="container hero-grid">
+    <div>
+      <p class="label">Scientific data consultancy, UK</p>
+      <h1>You send messy instrument files. We send back clean data and an explanation.</h1>
+      <p class="lede">Cleaning, analysis and Python automation for researchers, engineers and technical businesses. Every project is done by a working physicist.</p>
+      <a class="btn" href="#contact" data-email="cta">Send us your dataset</a><a class="text-link" href="#work">See worked examples &rarr;</a>
     </div>
+    <figure class="hero-fig">
+      <img src="assets/images/ligo_spectrogram.webp" alt="Spectrogram of LIGO detector data showing a signal rising in frequency" width="1600" height="923" fetchpriority="high" decoding="async">
+      <figcaption><b>Fig. 1</b> &mdash; Public LIGO data after whitening and band-pass filtering. <a href="projects/ligo.html" style="color:var(--blue-text)">How it was done</a></figcaption>
+    </figure>
+  </div>
+</section>
+
+<section class="results">
+  <div class="container">
+    <p class="label">From the worked examples</p>
+    <dl class="log">
+      <div><dt>4.64 ms</dt><dd>delay measured between the two LIGO detectors</dd></div>
+      <div><dt>1,550 / 1,920</dt><dd>Solar Orbiter waveforms kept after automatic fitting and quality control</dd></div>
+      <div><dt>30 &rarr; 1</dt><dd>inconsistent experiment files merged into one validated dataset</dd></div>
+    </dl>
   </div>
 </section>
 
 <section class="section" id="work">
   <div class="container">
-    <h2>Example work</h2>
-    <p class="intro">Each example uses public mission data or a synthetic dataset, so it shows how we work rather than describing a past client.</p>
-    <div class="rows">
-      <a class="project-row" href="projects/co2.html">
-        <h3>30 inconsistent files became one validated dataset</h3>
-        <div><p>Experimental files cleaned, checked and flagged by an automated quality-control workflow, then used for a reproducible calibration analysis.</p><p class="tag">Example project, synthetic dataset. Python, pandas, quality control</p></div>
-        <div class="thumb"><img src="assets/images/co2_raw_vs_cleaned.webp" alt="" width="1600" height="1242" loading="lazy" decoding="async"></div>
-      </a>
-      <a class="project-row" href="projects/ligo.html">
-        <h3>4.64 ms delay between two LIGO detectors</h3>
-        <div><p>Real detector data whitened, filtered and time-aligned to find when the same signal reached each observatory.</p><p class="tag">Example project, public LIGO data. SciPy, FFT, cross-correlation</p></div>
-        <div class="thumb"><img src="assets/images/ligo_spectrogram.webp" alt="" width="1600" height="923" loading="lazy" decoding="async"></div>
-      </a>
-      <a class="project-row" href="projects/solar-orbiter.html">
-        <h3>1,920 waveforms fitted automatically, 1,550 kept</h3>
-        <div><p>Solar Orbiter dust-impact waveforms fitted with a physical model, then quality-controlled across the whole set.</p><p class="tag">Example project, public Solar Orbiter data. Nonlinear fitting, batch analysis</p></div>
-        <div class="thumb"><img src="assets/images/solar_model_fit.webp" alt="" width="1600" height="878" loading="lazy" decoding="async"></div>
-      </a>
+    <p class="label">Worked examples</p>
+    <h2>Three examples of how we work</h2>
+    <p class="intro">Each one uses public mission data or a synthetic dataset, so it shows our method without describing a past client.</p>
+    <div class="entries">
+      <article class="entry">
+        <p class="entry-no"><b>01</b>Synthetic data</p>
+        <div>
+          <h3><a href="projects/co2.html">30 inconsistent files became one validated dataset</a></h3>
+          <p>Experimental files cleaned, checked and flagged by an automated quality-control workflow, then used for a reproducible calibration analysis.</p>
+          <p class="meta">Python, pandas, quality control</p>
+        </div>
+        <figure><img src="assets/images/co2_raw_vs_cleaned.webp" alt="" width="1600" height="1242" loading="lazy" decoding="async"><figcaption>Raw against cleaned data.</figcaption></figure>
+      </article>
+      <article class="entry">
+        <p class="entry-no"><b>02</b>Public LIGO data</p>
+        <div>
+          <h3><a href="projects/ligo.html">4.64 ms delay between two LIGO detectors</a></h3>
+          <p>Real detector data whitened, filtered and time-aligned to find when the same signal reached each observatory.</p>
+          <p class="meta">SciPy, FFT, cross-correlation</p>
+        </div>
+        <figure><img src="assets/images/ligo_spectrogram.webp" alt="" width="1600" height="923" loading="lazy" decoding="async"><figcaption>Spectrogram of the processed strain.</figcaption></figure>
+      </article>
+      <article class="entry">
+        <p class="entry-no"><b>03</b>Public Solar Orbiter data</p>
+        <div>
+          <h3><a href="projects/solar-orbiter.html">1,920 waveforms fitted automatically, 1,550 kept</a></h3>
+          <p>Dust-impact waveforms fitted with a physical model, then quality-controlled across the whole set.</p>
+          <p class="meta">Nonlinear fitting, batch analysis</p>
+        </div>
+        <figure><img src="assets/images/solar_model_fit.webp" alt="" width="1600" height="878" loading="lazy" decoding="async"><figcaption>Model fit to one waveform.</figcaption></figure>
+      </article>
     </div>
   </div>
 </section>
 
-<section class="section band-dark" id="services">
+<section class="section" id="services" style="padding-top:0">
   <div class="container">
-    <h2>Services</h2>
-    <p class="intro">Cleaning, analysis and automation for scientific and engineering data.</p>
-    <div class="cols">
-      <div><h3>Data cleaning</h3><p>Validating and restructuring CSV, Excel, HDF5 and instrument files, including noisy sensor and physiological signals, with documented quality-control checks.</p></div>
-      <div><h3>Analysis and figures</h3><p>Signal processing, model fitting, statistics and technical figures for research and engineering datasets.</p></div>
-      <div><h3>Python automation</h3><p>Reusable scripts for repetitive data processing, file handling and reporting.</p></div>
+    <p class="label">What we do</p>
+    <h2>Three jobs, done properly</h2>
+    <div class="ruled" style="margin-top:36px">
+      <div><p class="no">A</p><h3>Data cleaning</h3><p>Validating and restructuring CSV, Excel, HDF5 and instrument files, including noisy sensor and physiological signals, with documented quality-control checks.</p></div>
+      <div><p class="no">B</p><h3>Analysis and figures</h3><p>Signal processing, model fitting, statistics and technical figures for research and engineering datasets.</p></div>
+      <div><p class="no">C</p><h3>Python automation</h3><p>Reusable scripts that repeat the data processing, file handling and reporting for you.</p></div>
     </div>
   </div>
 </section>
 
-<section class="section team" id="team">
+<section class="section band-mist" id="team">
   <div class="container">
-    <h2>Team</h2>
-    <p class="intro">Two people, with separate jobs.</p>
-    <div class="cols">
-      <div><h3>Freya, owner</h3><p>Handles enquiries, scoping, quotes, scheduling and invoicing.</p></div>
-      <div><h3>Amalie, lead scientist</h3><p>Does the technical work on every project. PhD researcher in photonics at the University of Southampton, with an MSc in space physics.</p></div>
+    <p class="label">Who does what</p>
+    <h2>Two people, separate jobs</h2>
+    <div class="ruled" style="margin-top:36px">
+      <div><p class="no">Owner</p><h3>Freya</h3><p>Handles enquiries, scoping, quotes, scheduling and invoicing.</p></div>
+      <div><p class="no">Scientist</p><h3>Amalie</h3><p>Does the technical work on every project. PhD researcher in photonics at the University of Southampton, with an MSc in space physics.</p></div>
     </div>
   </div>
 </section>
 
-<section class="section band-mist" id="contact">
-  <div class="container">
-    <h2>Tell us about your data</h2>
-    <p>Say what the data is and what you want to get out of it. We'll get back to you with a plan and a price before any work starts.</p>
-    <a class="btn" href="#contact" data-email="cta">Send us your dataset</a>
-    <p class="tag">Or email <a data-email="text" href="#contact">hello [at] pymatician.co.uk</a></p>
+<section class="section" id="contact">
+  <div class="container enquiry">
+    <div>
+      <p class="label">Enquiries</p>
+      <h2>Tell us about your data</h2>
+      <p>We reply with a plan and a price before any work starts.</p>
+      <a class="btn" href="#contact" data-email="cta">Send us your dataset</a>
+      <p class="meta" style="font-family:var(--mono);font-size:.85rem;color:var(--grey)">Or email <a data-email="text" href="#contact" style="color:var(--blue-text)">hello [at] pymatician.co.uk</a></p>
+    </div>
+    <ul class="checklist" aria-label="What to include">
+      <li>What the data is and which instrument made it</li>
+      <li>What you want to get out of it</li>
+      <li>A sample file, if you can share one</li>
+      <li>Your deadline</li>
+    </ul>
   </div>
 </section>
 </main>
