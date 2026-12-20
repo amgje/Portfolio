@@ -1,7 +1,34 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Extracting a gravitational-wave signal from LIGO detector data — PyMatician</title><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&display=swap"><link rel="stylesheet" href="../styles.css?v=20261216b"><link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="upgrade-insecure-requests">
+<title>Extracting a gravitational-wave signal from LIGO data | PyMatician</title>
+<meta name="description" content="Real public LIGO strain data whitened, filtered and time-aligned to estimate the 4.64 ms delay between the Hanford and Livingston detectors.">
+<link rel="canonical" href="https://pymatician.co.uk/projects/ligo.html">
+<meta name="theme-color" content="#0F1B2D">
+<meta property="og:type" content="website"><meta property="og:site_name" content="PyMatician"><meta property="og:locale" content="en_GB"><meta property="og:title" content="Extracting a gravitational-wave signal from LIGO data | PyMatician"><meta property="og:description" content="Real public LIGO strain data whitened, filtered and time-aligned to estimate the 4.64 ms delay between the Hanford and Livingston detectors."><meta property="og:url" content="https://pymatician.co.uk/projects/ligo.html"><meta property="og:image" content="https://pymatician.co.uk/assets/og-image.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="PyMatician: scientific data, turned into results"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Extracting a gravitational-wave signal from LIGO data | PyMatician"><meta name="twitter:description" content="Real public LIGO strain data whitened, filtered and time-aligned to estimate the 4.64 ms delay between the Hanford and Livingston detectors."><meta name="twitter:image" content="https://pymatician.co.uk/assets/og-image.png">
+<link rel="preload" href="../assets/fonts/ibm-plex-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../assets/fonts/ibm-plex-sans-latin-500-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../styles.css?v=20261220">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<script src="../site.js" defer></script>
 </head>
-<body><header class="site-header"><div class="container nav"><a class="brand" href="../index.html"><img src="../assets/pymatician-logo-header-dark.svg" alt="PyMatician" width="360" height="72"></a><nav class="nav-links"><a href="../index.html#work">Examples</a><a href="../index.html#team">Team</a><a class="cta" href="../index.html#contact">Contact</a></nav></div></header>
-<main>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="container nav">
+    <a class="brand" href="../index.html"><img src="../assets/pymatician-logo-header-dark.svg" alt="PyMatician home" width="360" height="72"></a>
+    <nav class="nav-links" aria-label="Main">
+      <a href="../index.html#work">Examples</a><a href="../index.html#team">Team</a>
+      <a class="cta" href="../index.html#contact" data-email="cta">Send us your dataset</a>
+    </nav>
+  </div>
+</header>
+<main id="main">
 <section class="project-hero"><div class="container"><p class="kicker">Example project 02 · public LIGO data</p><h1>Extracting a gravitational-wave signal from LIGO detector data</h1><p class="project-summary">A rebuilt MSc signal-processing case study using real public HDF5 strain data from the Hanford and Livingston detectors.</p><div class="project-facts"><span><strong>4096 Hz</strong> sampling rate</span><span><strong>30–300 Hz</strong> analysis band</span><span><strong>4.64 ms</strong> estimated detector lag</span></div><p class="project-by">Worked by Amalie Gjelsvik, Lead Scientist</p></div></section>
 
 <section class="case-section">
@@ -12,7 +39,7 @@
       <p>Gravitational-wave strain measurements are dominated by detector noise. Amalie rebuilt the analysis as a clear Python workflow using spectral whitening, zero-phase band-pass filtering and detector alignment.</p>
     </div>
     <div>
-      <div class="figure"><img src="../assets/images/ligo_raw_strain.png" alt="Raw LIGO strain"></div>
+      <div class="figure"><img src="../assets/images/ligo_raw_strain.webp" alt="Chart of raw Hanford and Livingston detector strain around the event" width="1600" height="878" loading="lazy" decoding="async"></div>
       <p class="caption">Raw Hanford and Livingston detector strain around the event.</p>
     </div>
   </div>
@@ -26,7 +53,7 @@
       <div class="process">HDF5 → event window → PSD estimation → whitening → 30–300 Hz band-pass → cross-correlation → alignment</div>
     </div>
     <div>
-      <div class="figure"><img src="../assets/images/ligo_processing_stages.png" alt="LIGO processing stages"></div>
+      <div class="figure"><img src="../assets/images/ligo_processing_stages.webp" alt="Charts of the LIGO strain at the raw, whitened and band-limited processing stages" width="1600" height="1398" loading="lazy" decoding="async"></div>
       <p class="caption">Raw, whitened and band-limited processing stages.</p>
     </div>
   </div>
@@ -40,9 +67,23 @@
       <p class="tools">Python, NumPy, SciPy, h5py, HDF5, FFT, PSD estimation, digital filtering, cross-correlation, spectrograms</p>
     </div>
     <div>
-      <div class="figure"><img src="../assets/images/ligo_spectrogram.png" alt="LIGO spectrogram"></div>
+      <div class="figure"><img src="../assets/images/ligo_spectrogram.webp" alt="Spectrogram showing the time-frequency content of the processed LIGO strain" width="1600" height="923" loading="lazy" decoding="async"></div>
       <p class="caption">Time-frequency analysis of the processed LIGO strain.</p>
     </div>
   </div>
 </section>
-</main><footer><div class="container">© 2026 PyMatician</div></footer></body></html>
+<section class="band-mist cta-band">
+  <div class="container">
+    <h2>Have data like this?</h2>
+    <p>Tell us what you have and what you want from it. We'll reply with a plan and a price before any work starts.</p>
+    <a class="btn" href="../index.html#contact" data-email="cta">Send us your dataset</a>
+  </div>
+</section>
+</main>
+
+<footer><div class="container footer-grid">
+  <p>PyMatician is a trading name of Freya Jensen. <!--ADDRESS--></p>
+  <p class="footer-links"><a href="../privacy.html">Privacy policy</a><a href="../terms.html">Terms of service</a></p>
+  <p class="footer-copy">© 2026 Freya Jensen, trading as PyMatician. Email <a data-email="text" href="../index.html#contact">hello [at] pymatician.co.uk</a></p>
+</div></footer>
+</body></html>

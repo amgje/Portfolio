@@ -1,7 +1,34 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Scientific data cleaning and calibration — PyMatician</title><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&display=swap"><link rel="stylesheet" href="../styles.css?v=20261216b"><link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="upgrade-insecure-requests">
+<title>Scientific data cleaning and calibration | PyMatician</title>
+<meta name="description" content="How a synthetic set of 30 inconsistent experimental files was cleaned, quality-checked and turned into a reproducible calibration analysis with Python.">
+<link rel="canonical" href="https://pymatician.co.uk/projects/co2.html">
+<meta name="theme-color" content="#0F1B2D">
+<meta property="og:type" content="website"><meta property="og:site_name" content="PyMatician"><meta property="og:locale" content="en_GB"><meta property="og:title" content="Scientific data cleaning and calibration | PyMatician"><meta property="og:description" content="How a synthetic set of 30 inconsistent experimental files was cleaned, quality-checked and turned into a reproducible calibration analysis with Python."><meta property="og:url" content="https://pymatician.co.uk/projects/co2.html"><meta property="og:image" content="https://pymatician.co.uk/assets/og-image.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="PyMatician: scientific data, turned into results"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Scientific data cleaning and calibration | PyMatician"><meta name="twitter:description" content="How a synthetic set of 30 inconsistent experimental files was cleaned, quality-checked and turned into a reproducible calibration analysis with Python."><meta name="twitter:image" content="https://pymatician.co.uk/assets/og-image.png">
+<link rel="preload" href="../assets/fonts/ibm-plex-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../assets/fonts/ibm-plex-sans-latin-500-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../styles.css?v=20261220">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<script src="../site.js" defer></script>
 </head>
-<body><header class="site-header"><div class="container nav"><a class="brand" href="../index.html"><img src="../assets/pymatician-logo-header-dark.svg" alt="PyMatician" width="360" height="72"></a><nav class="nav-links"><a href="../index.html#work">Examples</a><a href="../index.html#team">Team</a><a class="cta" href="../index.html#contact">Contact</a></nav></div></header>
-<main>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="container nav">
+    <a class="brand" href="../index.html"><img src="../assets/pymatician-logo-header-dark.svg" alt="PyMatician home" width="360" height="72"></a>
+    <nav class="nav-links" aria-label="Main">
+      <a href="../index.html#work">Examples</a><a href="../index.html#team">Team</a>
+      <a class="cta" href="../index.html#contact" data-email="cta">Send us your dataset</a>
+    </nav>
+  </div>
+</header>
+<main id="main">
 <section class="project-hero"><div class="container"><p class="kicker">Example project 01 · synthetic dataset</p><h1>Scientific data cleaning and calibration</h1><p class="project-summary">A synthetic client-style case study showing how Amalie, our lead scientist, handles inconsistent experimental files, missing data, duplicate rows, anomalous spikes and repeatable calibration analysis.</p><div class="project-facts"><span><strong>30</strong> input files</span><span><strong>12,000</strong> measurements</span><span><strong>5</strong> repeats per concentration</span></div><p class="project-by">Worked by Amalie Gjelsvik, Lead Scientist</p></div></section>
 
 <section class="case-section">
@@ -13,7 +40,7 @@
       <div class="process">Raw files → schema standardisation → quality control → spike detection → interpolation → clean master dataset</div>
     </div>
     <div>
-      <div class="figure"><img src="../assets/images/co2_raw_vs_cleaned.png" alt="Raw versus cleaned sensor signal"></div>
+      <div class="figure"><img src="../assets/images/co2_raw_vs_cleaned.webp" alt="Chart of a raw sensor signal next to the cleaned signal, with automatically detected spikes" width="1600" height="1242" loading="lazy" decoding="async"></div>
       <p class="caption">Raw and cleaned example showing automatically detected signal spikes.</p>
     </div>
   </div>
@@ -26,7 +53,7 @@
       <p>The pipeline standardised schemas, recovered numeric measurements stored as text, removed exact duplicate rows, flagged missing measurements and detected anomalous spikes. Quality-control flags were retained in the final dataset.</p>
     </div>
     <div>
-      <div class="figure"><img src="../assets/images/co2_qc_summary.png" alt="Data quality summary"></div>
+      <div class="figure"><img src="../assets/images/co2_qc_summary.webp" alt="Chart summarising the automated data quality-control results across all 30 files" width="1600" height="1133" loading="lazy" decoding="async"></div>
       <p class="caption">Automated quality-control summary across all 30 files.</p>
     </div>
   </div>
@@ -40,9 +67,23 @@
       <p class="tools">Python, pandas, NumPy, Matplotlib, robust outlier detection, batch processing</p>
     </div>
     <div>
-      <div class="figure"><img src="../assets/images/co2_calibration.png" alt="CO2 calibration result"></div>
+      <div class="figure"><img src="../assets/images/co2_calibration.webp" alt="Calibration and repeatability chart made from the cleaned dataset" width="1600" height="1184" loading="lazy" decoding="async"></div>
       <p class="caption">Calibration and repeatability analysis from the cleaned dataset.</p>
     </div>
   </div>
 </section>
-</main><footer><div class="container">© 2026 PyMatician</div></footer></body></html>
+<section class="band-mist cta-band">
+  <div class="container">
+    <h2>Have data like this?</h2>
+    <p>Tell us what you have and what you want from it. We'll reply with a plan and a price before any work starts.</p>
+    <a class="btn" href="../index.html#contact" data-email="cta">Send us your dataset</a>
+  </div>
+</section>
+</main>
+
+<footer><div class="container footer-grid">
+  <p>PyMatician is a trading name of Freya Jensen. <!--ADDRESS--></p>
+  <p class="footer-links"><a href="../privacy.html">Privacy policy</a><a href="../terms.html">Terms of service</a></p>
+  <p class="footer-copy">© 2026 Freya Jensen, trading as PyMatician. Email <a data-email="text" href="../index.html#contact">hello [at] pymatician.co.uk</a></p>
+</div></footer>
+</body></html>
