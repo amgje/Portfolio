@@ -3,30 +3,39 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="description" content="PyMatician — a small UK scientific data consultancy offering data cleaning, signal processing, analysis and Python automation.">
-<title>PyMatician — Scientific Data Analysis</title>
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&display=swap"><link rel="stylesheet" href="styles.css?v=20261216b">
+<meta http-equiv="Content-Security-Policy" content="upgrade-insecure-requests">
+<title>PyMatician | Scientific data analysis and Python automation</title>
+<meta name="description" content="A small UK scientific data consultancy: data cleaning, analysis and Python automation for researchers, engineers and technical businesses.">
+<link rel="canonical" href="https://pymatician.co.uk/">
+<meta name="theme-color" content="#0F1B2D">
+<meta property="og:type" content="website"><meta property="og:site_name" content="PyMatician"><meta property="og:locale" content="en_GB"><meta property="og:title" content="PyMatician | Scientific data analysis and Python automation"><meta property="og:description" content="A small UK scientific data consultancy: data cleaning, analysis and Python automation for researchers, engineers and technical businesses."><meta property="og:url" content="https://pymatician.co.uk/"><meta property="og:image" content="https://pymatician.co.uk/assets/og-image.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="PyMatician: scientific data, turned into results"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="PyMatician | Scientific data analysis and Python automation"><meta name="twitter:description" content="A small UK scientific data consultancy: data cleaning, analysis and Python automation for researchers, engineers and technical businesses."><meta name="twitter:image" content="https://pymatician.co.uk/assets/og-image.png">
+<link rel="preload" href="assets/fonts/ibm-plex-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/ibm-plex-sans-latin-500-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="styles.css?v=20261220">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="icon" href="favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"ProfessionalService","name":"PyMatician","url":"https://pymatician.co.uk/","logo":"https://pymatician.co.uk/assets/icon-512.png","description":"Scientific data cleaning, analysis and Python automation."}</script>
+<script src="site.js" defer></script>
 </head>
 <body>
+<a class="skip-link" href="#main">Skip to content</a>
 <header class="site-header">
   <div class="container nav">
-    <a class="brand" href="index.html"><img src="assets/pymatician-logo-header-dark.svg" alt="PyMatician" width="360" height="72"></a>
-    <nav class="nav-links">
-      <a href="#work">Work</a>
-      <a href="#services">Services</a>
-      <a href="#team">Team</a>
-      <a class="cta" href="#contact">Get in touch</a>
+    <a class="brand" href="index.html"><img src="assets/pymatician-logo-header-dark.svg" alt="PyMatician home" width="360" height="72"></a>
+    <nav class="nav-links" aria-label="Main">
+      <a href="#work">Work</a><a href="#services">Services</a><a href="#team">Team</a>
+      <a class="cta" href="#contact" data-email="cta">Send us your dataset</a>
     </nav>
   </div>
 </header>
 
-<main>
+<main id="main">
 <section class="hero">
   <div class="container">
     <h1>Scientific data, turned into results.</h1>
     <p class="lede">Data cleaning, analysis and Python automation for researchers, engineers and technical businesses.</p>
-    <a class="btn" href="#contact">Send us your dataset</a><a class="btn outline" href="#work">See example work</a>
+    <a class="btn" href="#contact" data-email="cta">Send us your dataset</a><a class="link-light" href="#work">See example work &rarr;</a>
     <div class="verbs">
       <div><h2>Clean</h2><p>Messy files, mixed formats and noisy signals become one validated dataset.</p></div>
       <div><h2>Analyse</h2><p>Signal processing, model fitting and statistics, with figures you can publish.</p></div>
@@ -43,17 +52,17 @@
       <a class="project-row" href="projects/co2.html">
         <h3>30 inconsistent files became one validated dataset</h3>
         <div><p>Experimental files cleaned, checked and flagged by an automated quality-control workflow, then used for a reproducible calibration analysis.</p><p class="tag">Example project, synthetic dataset. Python, pandas, quality control</p></div>
-        <div class="thumb"><img src="assets/images/co2_raw_vs_cleaned.png" alt="" loading="lazy"></div>
+        <div class="thumb"><img src="assets/images/co2_raw_vs_cleaned.webp" alt="" width="1600" height="1242" loading="lazy" decoding="async"></div>
       </a>
       <a class="project-row" href="projects/ligo.html">
         <h3>4.64 ms delay between two LIGO detectors</h3>
         <div><p>Real detector data whitened, filtered and time-aligned to find when the same signal reached each observatory.</p><p class="tag">Example project, public LIGO data. SciPy, FFT, cross-correlation</p></div>
-        <div class="thumb"><img src="assets/images/ligo_spectrogram.png" alt="" loading="lazy"></div>
+        <div class="thumb"><img src="assets/images/ligo_spectrogram.webp" alt="" width="1600" height="923" loading="lazy" decoding="async"></div>
       </a>
       <a class="project-row" href="projects/solar-orbiter.html">
         <h3>1,920 waveforms fitted automatically, 1,550 kept</h3>
         <div><p>Solar Orbiter dust-impact waveforms fitted with a physical model, then quality-controlled across the whole set.</p><p class="tag">Example project, public Solar Orbiter data. Nonlinear fitting, batch analysis</p></div>
-        <div class="thumb"><img src="assets/images/solar_model_fit.png" alt="" loading="lazy"></div>
+        <div class="thumb"><img src="assets/images/solar_model_fit.webp" alt="" width="1600" height="878" loading="lazy" decoding="async"></div>
       </a>
     </div>
   </div>
@@ -84,13 +93,17 @@
 
 <section class="section band-mist" id="contact">
   <div class="container">
-    <h2>Send us your dataset</h2>
-    <p>Tell us about your data and what you want to get out of it. We'll get back to you with a plan and a price before any work starts.</p>
-    <a class="btn" href="mailto:hello@pymatician.co.uk">Email us</a>
+    <h2>Tell us about your data</h2>
+    <p>Say what the data is and what you want to get out of it. We'll get back to you with a plan and a price before any work starts.</p>
+    <a class="btn" href="#contact" data-email="cta">Send us your dataset</a>
+    <p class="tag">Or email <a data-email="text" href="#contact">hello [at] pymatician.co.uk</a></p>
   </div>
 </section>
 </main>
 
-<footer><div class="container">© 2026 PyMatician</div></footer>
-</body>
-</html>
+<footer><div class="container footer-grid">
+  <p>PyMatician is a trading name of Freya Jensen. <!--ADDRESS--></p>
+  <p class="footer-links"><a href="privacy.html">Privacy policy</a><a href="terms.html">Terms of service</a></p>
+  <p class="footer-copy">© 2026 Freya Jensen, trading as PyMatician. Email <a data-email="text" href="index.html#contact">hello [at] pymatician.co.uk</a></p>
+</div></footer>
+</body></html>
